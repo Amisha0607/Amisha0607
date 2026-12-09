@@ -1,15 +1,17 @@
-# Hi I'm Amisha 👋 
-### CSE Final Year at [JIIT, Noida](https://www.jiit.ac.in)
+# Hi I am Amisha 👋 
+### M.S. Data Science Student at [University of Minnesota](https://twin-cities.umn.edu/)
 
-Highly enthusiastic about being good at everything. Research and innovation excites me a lot. </br>
-input("coffee") </br>
-if coffee == true: </br>
+I am a data scientist and analytics engineer pursuing a Master's in Data Science in Minnesota, building scalable, data-driven solutions to solve high-impact business problems.</br>
+My technical stack centers on SQL, Python, Data Visualization, and end-to-end ETL/ELT pipeline architecture, backed by graduate coursework in machine learning, data mining, mathematical optimization, and applied statistics. I specialize in engineering reproducible data workflows, translating ambiguous business problems into rigorous analytical frameworks, and shipping production-grade insights with cross-functional teams.</br>
+My background spans business strategy, pharmaceutical analytics, and data-driven consulting. At ZS Associates, I engineered analytical workflows and strategic solutions recognized by clients for technical rigor, rapid iteration, and reliable execution. Driven by a focus on machine learning, data mining, and statistical modeling, I am focused on applying modern data science to bridge critical data and operational gaps across the healthcare and pharmaceutical ecosystem.</br>
+I thrive on turning noisy, high-dimensional ambiguity into clarity and algorithmic competitive advantage. My goal is to redefine how organizations leverage data—not as a passive reporting layer, but as the core decision engine behind every major product and strategic move.</br>
+Outside of shipping code and models, I enjoy reading, traveling, and capturing cultures and moments through the camera lens.</br>
 &nbsp;&nbsp;&nbsp;return product </br>
 
 <p align ="center" > <img src= "https://camo.githubusercontent.com/6f5e3ead776bc722fbfc3da2c8b1454a7a5f27a07b34c0ced075f90a6c25a3be/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313630302f302a4b32574c4d5445784c79696461374f522e676966"> 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Amisha0607&label=Profile%20views&color=0e75b6&style=flat" alt="Amisha0607" /> </p>
 
-- ✨ Reach me at **amisharma0607@gmail.com**
+- ✨ Reach me at **amish001@umn.edu**
 
 - ⚡ Small tip - **Always code as if the person who ends up maintaining your code will be a violent psychopath who knows where you live...**
 
@@ -30,7 +32,7 @@ if coffee == true: </br>
 </p>
 </br>
 
-### I use <img width="20" height="20" alt="Git" width="26px" src="https://github.com/Ujjwal-Shekhawat/Ujjwal-Shekhawat/blob/master/icons/windows8/windows8-original.svg" /> <img width="20" height="20" alt="Git" width="26px" src="https://github.com/Ujjwal-Shekhawat/Ujjwal-Shekhawat/blob/master/icons/ubuntu/ubuntu-plain.svg" />
+### I use <img width="26" height="26" alt="macOS" src="https://jsdelivr.net" />
 
 
 ### Languages and Tools:  
@@ -40,9 +42,6 @@ if coffee == true: </br>
 
 <a href="https://github.com/Amisha0607">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amisha0607&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/Amisha0607">
- <img align="center" src="https://github-readme-stats.vercel.app/api?username=Amisha0607&show_icons=true&theme=tokyonight&hide_border=true" alt="Amisha's github stats"/>
 </a>
 
 <div>
