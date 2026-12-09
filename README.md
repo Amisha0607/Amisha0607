@@ -28,9 +28,8 @@ Outside of shipping code and models, I enjoy reading, traveling, and capturing c
 <a href="https://www.leetcode.com/amisha67/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="amisha67" height="30" width="40" /></a>
 <a href="https://twitter.com/amisha0607" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="amisha0607" height="30" width="40" /></a>
 </p>
-</br>
 
-### I use <img width="26" height="26" alt="iOS" src="https://simpleicons.org" />
+### I use <img width="26" height="26" alt="macOS" src="https://jsdelivr.net" />
 
 ### Languages and Tools:  
 
