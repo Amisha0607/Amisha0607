@@ -30,7 +30,7 @@ Outside of shipping code and models, I enjoy reading, traveling, and capturing c
 </p>
 </br>
 
-### I use <img width="26" height="26" alt="macOS" src="https://simpleicons.org" />
+### I use <img width="26" height="26" alt="iOS" src="https://simpleicons.org" />
 
 ### Languages and Tools:  
 
