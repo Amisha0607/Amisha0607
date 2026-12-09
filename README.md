@@ -40,7 +40,3 @@ Outside of shipping code and models, I enjoy reading, traveling, and capturing c
 
 <div>
 </div>
-
-<div align="center">
-
-</div>
